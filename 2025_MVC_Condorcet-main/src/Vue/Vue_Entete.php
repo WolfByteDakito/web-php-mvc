@@ -4,13 +4,11 @@ class Vue_Entete {
 
 static function donneHTML():string
 { 
-return "<HTML>
-    <HEAD>
-        <title>
-            Page IMC
-        </title>
+return "<html>
 
-    </HEAD>
+    <head>
+        <title>Demande de ticket de ciné</title>
+    </head>
     <body></body>";
 }
 }
